@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.czblabs/czb-news",
+  "title": "CZB News",
+  "description": "Daily and weekly crypto news briefs, in-depth articles and a glossary from CZB News. Read-only.",
+  "version": "1.0.0",
+  "websiteUrl": "https://news.czb.com/en/api",
+  "repository": {
+    "url": "https://github.com/czblabs/czb-news-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://czb.com/images/czb-logo-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://news.czb.com/mcp"
+    }
+  ]
+}
