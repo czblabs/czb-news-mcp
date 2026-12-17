@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.czblabs/czb-news",
   "title": "CZB News",
-  "description": "Daily and weekly crypto news briefs, in-depth articles and a glossary from CZB News. Read-only.",
-  "version": "1.0.0",
+  "description": "Crypto news briefs, articles, glossary, theft database and on-chain alerts. Free API key.",
+  "version": "1.1.0",
   "websiteUrl": "https://news.czb.com/en/api",
   "repository": {
     "url": "https://github.com/czblabs/czb-news-mcp",
@@ -19,7 +19,15 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://news.czb.com/mcp"
+      "url": "https://news.czb.com/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Your CZB News API key. Free: sign in with a CZB account at https://news.czb.com/en/api and create one.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
     }
   ]
 }
